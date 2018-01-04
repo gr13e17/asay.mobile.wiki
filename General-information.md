@@ -7,6 +7,6 @@
 * Gradle version: 3.0.0
 * Android Studio version: 3.0
 * Android SDK: 
-   * minSDK: 15
+   * minSDK: 19
    * targetSDK: 26
 * Build tools version: 26.0.2
